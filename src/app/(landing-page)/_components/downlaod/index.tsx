@@ -107,18 +107,6 @@ const DownloadUI = () => {
                 <Typography component="li" variant="subtitle2" color="text.secondary" textAlign={"left"} mb={1}>
                   <strong>Visual Sticky Notes:</strong> Draggable sticky notes stay on your screen as a constant reminder
                 </Typography>
-                <Typography component="li" variant="subtitle2" color="text.secondary" textAlign={"left"} mb={1}>
-                  <strong>Editable Anytime:</strong> Update your purpose or extend time with one click
-                </Typography>
-                <Typography component="li" variant="subtitle2" color="text.secondary" textAlign={"left"} mb={1}>
-                  <strong>Timer Alerts & Notifications:</strong> Get notified when your time is up so you stay accountable
-                </Typography>
-                <Typography component="li" variant="subtitle2" color="text.secondary" textAlign={"left"} mb={1}>
-                  <strong>Custom Website Controls:</strong> Whitelist or blacklist specific sites based on your needs
-                </Typography>
-                <Typography component="li" variant="subtitle2" color="text.secondary" textAlign={"left"} mb={1}>
-                  <strong>Cross-Site Tracking:</strong> One sticky note per website for clear, organized focus
-                </Typography>
               </Box>
               
               <Typography
