@@ -87,6 +87,24 @@ const DownloadUI = () => {
                 {`Instead of blocking websites completely, Focus With Purpose helps you browse with intention. You decide why you're visiting and how long you stay — turning distractions into deliberate actions.`}
               </Typography>
               
+              <Box mb={3}>
+                <Card>
+                  <CardContent>
+                    <Typography component="h2" variant="h5" color="text.primary">
+                      How It Works
+                    </Typography>
+                    <CardMedia
+                      component={"iframe"}
+                      height={300}
+                      src="https://www.youtube.com/embed/fsu0EhLWVQ4"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                      allowFullScreen
+                      sx={{ mt: 1, borderRadius: 1, border: 0 }}
+                    />
+                  </CardContent>
+                </Card>
+              </Box>
+              
               <Typography
                 variant="h6"
                 color="text.primary"
@@ -200,23 +218,6 @@ const DownloadUI = () => {
                   {`By clicking the link above, you agree to our Terms of Use.`}
                 </Link>
               </Box>
-            </Grid>
-            <Grid item xs={12} md={5}>
-              <Card>
-                <CardContent>
-                  <Typography component="h2" variant="h5" color="text.primary">
-                    How It Works
-                  </Typography>
-                  <CardMedia
-                    component={"iframe"}
-                    height={300}
-                    src="https://www.youtube.com/embed/fsu0EhLWVQ4"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                    allowFullScreen
-                    sx={{ mt: 1, borderRadius: 1, border: 0 }}
-                  />
-                </CardContent>
-              </Card>
             </Grid>
           </Grid>
         </Box>
