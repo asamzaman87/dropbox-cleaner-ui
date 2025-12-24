@@ -12,16 +12,16 @@ export default async function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
-        <title>Focus With Purpose – Stay Focused & Productive Online</title>
+        <title>Dropbox Space Manager – Clean Up Your Dropbox Storage with ChatGPT</title>
         <meta
           name="description"
-          content="A powerful focus and time-management extension for intentional browsing. Set intentions, track progress, and stay productive with Focus With Purpose."
+          content="A Dropbox-powered backend tool that enables ChatGPT to identify and clean up files contributing to storage bloat in your Dropbox account. Detect large files and duplicates, then safely clean them up."
         />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
 
         {/* Open Graph tags */}
-        <meta property="og:title" content="Focus With Purpose – Stay Focused & Productive Online" />
-        <meta property="og:description" content="A powerful focus and time-management extension for intentional browsing. Set intentions, track progress, and stay productive with Focus With Purpose." />
+        <meta property="og:title" content="Dropbox Space Manager – Clean Up Your Dropbox Storage with ChatGPT" />
+        <meta property="og:description" content="A Dropbox-powered backend tool that enables ChatGPT to identify and clean up files contributing to storage bloat in your Dropbox account. Detect large files and duplicates, then safely clean them up." />
         <meta property="og:url" content="https://www.focuswithpurpose.com" />
         <meta property="og:type" content="website" />
         <meta property="og:image" content="/social-preview.png" />

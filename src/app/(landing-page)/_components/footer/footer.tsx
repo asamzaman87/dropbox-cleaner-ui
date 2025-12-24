@@ -17,7 +17,7 @@ function Copyright() {
   return (
     <Typography variant="subtitle2" sx={{ color: "text.secondary", mt: 1 }}>
       {"Copyright © "}
-      Focus With Purpose - {new Date().getFullYear()}
+      Dropbox Space Manager - {new Date().getFullYear()}
     </Typography>
   );
 }
@@ -71,7 +71,7 @@ export default function Footer() {
         >
           <Stack sx={{ width: { xs: "100%", md: "60%" } }} spacing={2}>
             <Image
-              alt="ReadeonIcon"
+              alt="Dropbox Space Manager Logo"
               src={"/images/logo.png"}
               width={40}
               height={40}
@@ -80,9 +80,7 @@ export default function Footer() {
               variant="subtitle2"
               sx={{ color: "text.secondary", mb: 2 }}
             >
-              A powerful focus and time-management extension for intentional browsing. 
-              Set intentions, track progress, and stay productive with Focus With Purpose — 
-              the smart focus extension for mindful browsing. Take control of your online time.
+              A Dropbox-powered backend tool that enables ChatGPT to identify and clean up files contributing to storage bloat in your Dropbox account. Detect large files and duplicates, then safely clean them up with user approval.
             </Typography>
             <Stack
               direction="row"
@@ -184,14 +182,14 @@ export default function Footer() {
               <Link
                 color="text.secondary"
                 variant="subtitle2"
-                href="https://docs.google.com/document/d/1pbF6rLQ1kQnPhfqMu7_vDg431Pp32uRBgedl8B48RRg/edit?usp=sharing"
+                href="https://docs.google.com/document/d/1tB36SJmk_h15GnUKWh7Zx1ybtUPI49utMc6sUr7TROs/edit?usp=sharing"
               >
                 Terms of Service
               </Link>
               <Link
                 color="text.secondary"
                 variant="subtitle2"
-                href="https://docs.google.com/document/d/1Acof9TCKysAcdziVm_i_vEJX5k5rR2RHooqlbHyqi2o/edit?usp=sharing"
+                href="https://docs.google.com/document/d/1XCEwrzpvX83VyNQ11P2Puh_v2-Zfvuwxaihmes0xztA/edit?usp=sharing"
               >
                 Privacy Policy
               </Link>

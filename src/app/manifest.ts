@@ -2,9 +2,9 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Focus With Purpose – Stay Focused & Productive Online",
-    short_name: "Focus With Purpose",
-    description: "A powerful focus and time-management extension for intentional browsing",
+    name: "Dropbox Space Manager – Clean Up Your Dropbox Storage with ChatGPT",
+    short_name: "Dropbox Space Manager",
+    description: "A Dropbox-powered backend tool that enables ChatGPT to identify and clean up files contributing to storage bloat",
     start_url: "/",
     display: "standalone",
     background_color: "#fff",

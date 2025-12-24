@@ -59,14 +59,14 @@ const DownloadUI = () => {
             src={"/images/logo.png"}
             width={100}
             height={100}
-            alt="focus-with-purpose-logo"
+            alt="dropbox-space-manager-logo"
           />
           <Typography component="h2" variant="h3" color="text.primary">
-            Focus With Purpose
+            Dropbox Space Manager
           </Typography>
 
           <Typography variant="h5" color="text.secondary">
-            {`Stay Focused & Productive Online ⏳`}
+            {`Clean Up Your Dropbox Storage with ChatGPT 🗂️`}
           </Typography>
           <Grid container my={1} spacing={5} alignItems={"flex-start"}>
             <Grid item xs={12} md={7}>
@@ -76,7 +76,7 @@ const DownloadUI = () => {
                 textAlign={"left"}
                 py={2}
               >
-                {`A powerful focus and time-management extension for intentional browsing`}
+                {`A Dropbox-powered backend tool for ChatGPT to identify and clean up storage bloat`}
               </Typography>
               <Typography
                 variant="subtitle2"
@@ -84,7 +84,7 @@ const DownloadUI = () => {
                 textAlign={"left"}
                 mb={2}
               >
-                {`Instead of blocking websites completely, Focus With Purpose helps you browse with intention. You decide why you're visiting and how long you stay — turning distractions into deliberate actions.`}
+                {`Dropbox Space Manager enables ChatGPT to detect problematic files in your Dropbox account and perform user-approved cleanup actions. This app operates within the ChatGPT Apps ecosystem, where ChatGPT delegates real-world actions to developer-built tools.`}
               </Typography>
               
               <Typography
@@ -99,13 +99,16 @@ const DownloadUI = () => {
               
               <Box component="ul" sx={{ pl: 2, mb: 2 }}>
                 <Typography component="li" variant="subtitle2" color="text.secondary" textAlign={"left"} mb={1}>
-                  <strong>Purpose Tracking:</strong> Define exactly why you are visiting each website to avoid mindless browsing
+                  <strong>Large File Detection:</strong> Identifies files exceeding a size threshold that significantly contribute to storage usage
                 </Typography>
                 <Typography component="li" variant="subtitle2" color="text.secondary" textAlign={"left"} mb={1}>
-                  <strong>Time Management & Countdown Timers:</strong> Set time limits and track your session with a visible countdown
+                  <strong>Duplicate File Detection:</strong> Identifies duplicate files based on content identity to help you reclaim storage space
                 </Typography>
                 <Typography component="li" variant="subtitle2" color="text.secondary" textAlign={"left"} mb={1}>
-                  <strong>Visual Sticky Notes:</strong> Draggable sticky notes stay on your screen as a constant reminder
+                  <strong>Unified Cleanup:</strong> Performs safe cleanup actions on files selected by the user or ChatGPT, with support for deletion or archiving
+                </Typography>
+                <Typography component="li" variant="subtitle2" color="text.secondary" textAlign={"left"} mb={1}>
+                  <strong>ChatGPT Integration:</strong> Works seamlessly through conversational instructions or UI interactions, with consistent behavior in both modes
                 </Typography>
               </Box>
               
@@ -115,7 +118,7 @@ const DownloadUI = () => {
                 textAlign={"left"}
                 mb={2}
               >
-                <strong>Perfect For:</strong> Students managing study time, professionals staying focused during work hours, remote workers avoiding distractions, and anyone trying to reduce screen time and build better habits.
+                <strong>Perfect For:</strong> Users with large Dropbox accounts looking to free up storage space, identify storage bloat, remove duplicate files, and manage their cloud storage more efficiently through natural conversation with ChatGPT.
               </Typography>
 
               <Box
@@ -149,7 +152,7 @@ const DownloadUI = () => {
       }}
     >
       <Image src="/images/chrome.png" alt="chrome" width={20} height={20} />
-      GET FOCUS WITH PURPOSE FOR CHROME
+      GET DROPBOX SPACE MANAGER FOR CHROME
     </Button>
 
     <Button
@@ -168,7 +171,7 @@ const DownloadUI = () => {
       }}
     >
       <Image src="/images/firefox.png" alt="firefox" width={20} height={20} />
-      GET FOCUS WITH PURPOSE FOR FIREFOX
+      GET DROPBOX SPACE MANAGER FOR FIREFOX
     </Button>
   </Box>
 
@@ -188,14 +191,14 @@ const DownloadUI = () => {
     }}
   >
     <Image src="/images/edge.png" alt="edge" width={20} height={20} />
-    GET FOCUS WITH PURPOSE FOR EDGE
+    GET DROPBOX SPACE MANAGER FOR EDGE
   </Button>
 </Box>
 
               <Box textAlign={"left"}>
                 <Link
                   variant="subtitle2"
-                  href="https://docs.google.com/document/d/1pbF6rLQ1kQnPhfqMu7_vDg431Pp32uRBgedl8B48RRg/edit?usp=sharing"
+                  href="https://docs.google.com/document/d/1tB36SJmk_h15GnUKWh7Zx1ybtUPI49utMc6sUr7TROs/edit?usp=sharing"
                 >
                   {`By clicking the link above, you agree to our Terms of Use.`}
                 </Link>
@@ -210,7 +213,7 @@ const DownloadUI = () => {
                   <CardMedia
                     component={"iframe"}
                     height={300}
-                    src="https://www.youtube.com/embed/fsu0EhLWVQ4"
+                    src="https://www.youtube.com/embed/n8nToQsfzlc"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                     allowFullScreen
                     sx={{ mt: 1, borderRadius: 1, border: 0 }}
